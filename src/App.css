@@ -1,0 +1,255 @@
+
+
+button {
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.user-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: 50px auto;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* chip input css */
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.headtext {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.input {
+   margin-top: 10px;
+    padding: 8px;
+    width: 300px;
+    border: 1px solid gray;
+    border-radius: 4px;  
+}
+
+.chips-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    gap: 8px;
+}
+
+.chip {
+    background-color: #e0e0e0;
+    padding: 6px 12px;
+    color: black;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.remove-chip {
+    margin-left: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: red;
+}
+
+
+/* evenodd css */
+
+/* Container */
+.even-odd-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2rem 3rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 360px;
+  height: 250px;
+}
+
+.even-odd-container:hover {
+  transform: scale(1.02);
+}
+
+/* Heading */
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #040539;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Input */
+.number-input {
+  width: 90%;
+  padding: 0.8rem 1rem;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 1.2rem;
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #333;
+  backdrop-filter: blur(6px);
+  outline: none;
+}
+
+.number-input::placeholder {
+  color: #555;
+}
+
+.number-input:focus {
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* Button */
+.check-button {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1rem;
+}
+
+.check-button:hover {
+  background: linear-gradient(135deg, #5a67d8, #6b46c1);
+}
+
+/* Result Area */
+.result-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2rem;
+}
+
+/* Loading Text */
+.loading {
+  font-size: 1rem;
+  font-style: italic;
+  color: #938cb4;
+}
+
+/* Final Result Text */
+.result {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #0c013f;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+
+/* General Accordion Styles */
+.accordion {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto; /* Thoda upar niche space bhi add kiya */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Accordion Item Styles */
+.accordion-item {
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Accordion Title Button */
+.accordion-title {
+    width: 100%;
+    padding: 16px 20px;
+    text-align: left;
+    background-color: #f1f1f1;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hover state: change bg color & text color */
+.accordion-title:hover {
+    background-color: #007BFF; /* nice blue */
+    color: white;
+}
+
+/* Active/open state */
+.accordion-title[aria-expanded="true"] {
+    background-color: #0056b3; /* darker blue */
+    color: white;
+}
+
+/* Chevron icon style: thoda size bada karte hain */
+.accordion-title span svg {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* Optional: Rotate icon when open */
+.accordion-title[aria-expanded="true"] span svg {
+    transform: rotate(180deg);
+}
+
+/* Accordion Content */
+.accordion-content {
+    padding: 16px 20px;
+    background-color: #fafafa;
+    border-top: 1px solid #ddd;
+    font-size: 15px;
+    color: #555;
+    line-height: 1.5;
+    text-align: left;
+}
